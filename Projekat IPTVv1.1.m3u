@@ -1,0 +1,23 @@
+﻿#EXTM3U
+#EXTINF:-1 tvg-id=""tvg-logo=""provider="":http-user-agent="",RTS 1
+https://webtvstream.bhtelecom.ba/rts1.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/5ZUk3ck.png"provider="":http-user-agent="",RTS 2
+https://webtvstream.bhtelecom.ba/rts2.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/01bZ5rw.png"provider="":http-user-agent="",RTS3
+https://webtvstream.bhtelecom.ba/sportklub1.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo="https://www.pink.rs/assets/images/logo-pinkrs-black.png"provider="":http-user-agent="",Pink
+https://edge8.pink.rs/pinktv/index.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/WECmUKH.png"provider="":http-user-agent="",Happy
+https://node1-ro-buh-nxdata.sweet.tv/stream/d7zbgmkepxaw2v7dt7x6imxmg5myjpx5xgse8vkjzb276rbecmqbdus68286dqbpwnhzusasayvxpqa3wriartuau9pt4evpw96jiqkkgm2tv32tferum8skypubmi6qkuzamsb55bepkt2d8x99tvbiqs3rpicwhic2nc92zywmybabp4qcfxuh38mcmzxy9k6vvwvr.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/0ZT3Bc2.png"provider="":http-user-agent="",Prva
+https://parlament.rtcg.me:1936/pr/smil:parlament.smil/playlist.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/DUBvfWb.png"provider="":http-user-agent="",Sport Klub 1
+http://91.132.74.5:8000/play/a00k
+#EXTINF:-1 tvg-id=""tvg-logo="https://i.imgur.com/tOlN5Rz.png"provider="":http-user-agent="",Sport Klub 2
+https://max2new.newkso.ru/max2/primasportklub2/mono.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo=""provider="":http-user-agent="",Al Jazeera Balkans
+https://live-hls-web-ajb.getaj.net/AJB/index.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo=""provider="":http-user-agent="",Belle Ammie
+http://92.60.238.10:1935/live/belleamie/playlist.m3u8
+#EXTINF:-1 tvg-id=""tvg-logo=""provider="":http-user-agent="",Kanal M
+http://176.67.210.1/hls/kanalm.m3u8
